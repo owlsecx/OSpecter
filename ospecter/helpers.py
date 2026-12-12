@@ -57,7 +57,7 @@ def print_open_summary(open_ports: List[Dict[str, Any]]):
         for hint in CVE_HINTS.get(r.get("service",""), []):
             print(f"  {c('│', C.DIM)}  {c('⚑ ' + hint, C.YELLOW)}")
 
-    # Risk score (v1.1)
+    # Risk score
     risk = compute_risk_score(open_ports)
     print()
     print(f"  {c('Risk Score:', C.WHITE)} {c(str(risk['score']), risk['color'] + C.BOLD)}/100  "

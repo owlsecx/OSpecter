@@ -6,7 +6,7 @@ from .palette import C
 from .servicedata import CVE_HINTS
 
 # ════════════════════════════════════════════════════════════════════════════
-#   RISK SCORE ENGINE  (NEW v1.1)
+#   RISK SCORE ENGINE
 # ════════════════════════════════════════════════════════════════════════════
 
 RISK_WEIGHTS: Dict[int, int] = {

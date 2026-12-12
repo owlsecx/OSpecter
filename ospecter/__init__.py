@@ -6,7 +6,7 @@
 #               traceroute, WAF detection, SSL/TLS audit, JSON/HTML/CSV export
 #  Developer  : khaled.s.haddad
 #  Website    : owlsec.org
-#  Version    : v1.1
+#  Version    : v1.0
 #  Year       : 2026
 #  License    : GPL-3.0
 # ╠══════════════════════════════════════════════════════════════════════════╣

@@ -3,7 +3,7 @@ from __future__ import annotations
 from typing import Dict
 
 # ════════════════════════════════════════════════════════════════════════════
-#   MAC OUI VENDOR LOOKUP  (NEW v1.1)
+#   MAC OUI VENDOR LOOKUP
 # ════════════════════════════════════════════════════════════════════════════
 
 OUI_VENDORS: Dict[str, str] = {

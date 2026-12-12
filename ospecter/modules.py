@@ -376,7 +376,7 @@ def module_scripted_probes():
 
 
 # ════════════════════════════════════════════════════════════════════════════
-#   MODULE: HTTP SECURITY HEADERS  (NEW v1.1)
+#   MODULE: HTTP SECURITY HEADERS
 # ════════════════════════════════════════════════════════════════════════════
 
 def module_http_headers():
@@ -416,7 +416,7 @@ def module_http_headers():
 
 
 # ════════════════════════════════════════════════════════════════════════════
-#   MODULE: SCAN DIFF  (NEW v1.1)
+#   MODULE: SCAN DIFF
 # ════════════════════════════════════════════════════════════════════════════
 
 def module_scan_diff():

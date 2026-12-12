@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ospecter"
-version = "1.1"
+version = "1.0"
 description = "Tactical port scanner with service fingerprinting, OS detection, CVE hints, SSL/TLS audit and risk scoring"
 readme = "README.md"
 requires-python = ">=3.8"

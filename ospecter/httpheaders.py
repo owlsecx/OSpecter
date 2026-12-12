@@ -5,7 +5,7 @@ import ssl
 from typing import Any, Dict
 
 # ════════════════════════════════════════════════════════════════════════════
-#   HTTP SECURITY HEADERS  (NEW v1.1)
+#   HTTP SECURITY HEADERS
 # ════════════════════════════════════════════════════════════════════════════
 
 SECURITY_HEADERS = (
@@ -37,7 +37,7 @@ def probe_http_security_headers(target: str, port: int = 443,
             sock = socket.create_connection((target, port), timeout=timeout)
         req = (
             f"GET / HTTP/1.1\r\nHost: {target}\r\n"
-            f"User-Agent: OSpecter/1.1\r\nConnection: close\r\n\r\n"
+            f"User-Agent: OSpecter/1.0\r\nConnection: close\r\n\r\n"
         )
         sock.settimeout(timeout)
         sock.sendall(req.encode())

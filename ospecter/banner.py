@@ -15,7 +15,7 @@ BANNER_ART = r"""
   ███████║██║     ███████╗╚██████╗   ██║   ███████╗██║  ██║
   ╚══════╝╚═╝     ╚══════╝ ╚═════╝   ╚═╝   ╚══════╝╚═╝  ╚═╝"""
 
-VERSION   = "v1.1"
+VERSION   = "v1.0"
 DEVELOPER = "khaled.s.haddad"
 WEBSITE   = "owlsec.org"
 

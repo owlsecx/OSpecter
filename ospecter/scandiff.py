@@ -4,7 +4,7 @@ import json
 from typing import Any, Dict
 
 # ════════════════════════════════════════════════════════════════════════════
-#   SCAN DIFF  (NEW v1.1)
+#   SCAN DIFF
 # ════════════════════════════════════════════════════════════════════════════
 
 def diff_scan_reports(path_a: str, path_b: str) -> Dict[str, Any]:
