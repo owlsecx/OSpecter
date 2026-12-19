@@ -8,7 +8,7 @@
 #  Website    : owlsec.org
 #  Version    : v1.0
 #  Year       : 2026
-#  License    : GPL-3.0
+#  License    : GPL-2.0
 # ╠══════════════════════════════════════════════════════════════════════════╣
 #  Features   :
 #    ▸ Scan modes  : SYN (stealth/root) · Connect · UDP · NULL · FIN · XMAS

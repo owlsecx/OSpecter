@@ -6,7 +6,7 @@ SYN · Connect · UDP · NULL · FIN · XMAS · SSL/TLS audit · CVE hints · Ri
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Linux-0a0a0a?style=flat-square&labelColor=b30000"/>
   <img src="https://img.shields.io/badge/Category-ONetwork-0a0a0a?style=flat-square&labelColor=b30000"/>
-  <img src="https://img.shields.io/badge/License-GPL--3.0-0a0a0a?style=flat-square&labelColor=b30000"/>
+  <img src="https://img.shields.io/badge/License-GPL--2.0-0a0a0a?style=flat-square&labelColor=b30000"/>
   <img src="https://img.shields.io/badge/Python-3.8%2B-0a0a0a?style=flat-square&labelColor=b30000"/>
   <img src="https://img.shields.io/badge/OwlSec-Toolkit-0a0a0a?style=flat-square&labelColor=b30000"/>
   <img src="https://img.shields.io/badge/Version-1.0-0a0a0a?style=flat-square&labelColor=b30000"/>
@@ -26,7 +26,7 @@ SYN · Connect · UDP · NULL · FIN · XMAS · SSL/TLS audit · CVE hints · Ri
 ## 📌 Overview
 
 > 🔓 **OSpecter is fully open source.** The complete source code is published in
-> this repository under the GNU GPL-3.0. Nothing is hidden: read it, build it, audit it.
+> this repository under the GNU GPL-2.0. Nothing is hidden: read it, build it, audit it.
 
 OSpecter is an interactive command-line port scanner for authorised network
 reconnaissance. It offers several scan modes, fingerprints services from their
@@ -194,4 +194,7 @@ tools, shipped in [Owl OS](https://github.com/owlsecx/owl-os).
 
 © 2026 Khaled.s.Haddad / Owlsec LLC
 
-Released under the [GNU General Public License v3.0](LICENSE).
+Released under the [GNU General Public License v2.0](LICENSE).
+
+This tool uses Scapy (GPL-2.0), so the tool as a whole is distributed
+under GPL-2.0.

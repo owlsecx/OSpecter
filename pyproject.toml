@@ -8,7 +8,7 @@ version = "1.0"
 description = "Tactical port scanner with service fingerprinting, OS detection, CVE hints, SSL/TLS audit and risk scoring"
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "GPL-3.0" }
+license = { text = "GPL-2.0" }
 authors = [{ name = "Khaled.s.Haddad" }]
 
 [project.optional-dependencies]
